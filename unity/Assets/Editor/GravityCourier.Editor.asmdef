@@ -1,0 +1,19 @@
+{
+    "name": "GravityCourier.Editor",
+    "rootNamespace": "GravityCourier.EditorTools",
+    "references": [
+        "GravityCourier.Core",
+        "GravityCourier.Game"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

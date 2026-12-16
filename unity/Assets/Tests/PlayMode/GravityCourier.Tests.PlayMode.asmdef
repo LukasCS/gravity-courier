@@ -1,0 +1,22 @@
+{
+    "name": "GravityCourier.Tests.PlayMode",
+    "rootNamespace": "GravityCourier.Tests",
+    "references": [
+        "GravityCourier.Core",
+        "GravityCourier.Game",
+        "UnityEngine.TestRunner"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -14,24 +14,33 @@ namespace GravityCourier.Core
         public static List<Input> Parse(string text)
         {
             var inputs = new List<Input>();
-            foreach (var raw in text.Split(new[] { ' ', '\n', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries))
+            foreach (var fullLine in text.Split('\n'))
             {
-                if (raw.StartsWith("//")) continue;
-                int i = 0;
-                bool flip = false;
-                if (raw[i] == 'F') { flip = true; i++; }
-                int move;
-                switch (raw[i])
-                {
-                    case 'L': move = -1; break;
-                    case 'R': move = 1; break;
-                    case 'N': move = 0; break;
-                    default: throw new FormatException($"bad route token '{raw}'");
-                }
-                int count = int.Parse(raw.Substring(i + 1));
-                for (int k = 0; k < count; k++) inputs.Add(new Input(move, flip && k == 0));
+                // "//" starts a comment that runs to the end of the line
+                int cut = fullLine.IndexOf("//", StringComparison.Ordinal);
+                var line = cut >= 0 ? fullLine.Substring(0, cut) : fullLine;
+                foreach (var raw in line.Split(new[] { ' ', '\r', '\t' }, StringSplitOptions.RemoveEmptyEntries))
+                    AddToken(inputs, raw);
             }
             return inputs;
+        }
+
+        static void AddToken(List<Input> inputs, string raw)
+        {
+            int i = 0;
+            bool flip = false;
+            if (raw[i] == 'F') { flip = true; i++; }
+            int move;
+            switch (raw[i])
+            {
+                case 'L': move = -1; break;
+                case 'R': move = 1; break;
+                case 'N': move = 0; break;
+                default: throw new FormatException($"bad route token '{raw}'");
+            }
+            if (!int.TryParse(raw.Substring(i + 1), out int count)) throw new FormatException($"bad route token '{raw}'");
+            if (count <= 0) throw new FormatException($"bad route token '{raw}'");
+            for (int k = 0; k < count; k++) inputs.Add(new Input(move, flip && k == 0));
         }
 
         public static string Format(IList<Input> inputs)
