@@ -1,0 +1,2 @@
+// Two Boxes: found by dotnet/Solver, 9.45 s, 6 flips, par 26 s
+R12 FR42 L24 FL24 N6 R132 FR66 FR84 L42 FL66 FL69

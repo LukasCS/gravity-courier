@@ -1,0 +1,2 @@
+// Night Delivery: found by dotnet/Solver, 10.03 s, 4 flips, par 40 s
+R30 FR30 L60 R96 FR66 FR6 L30 R144 L114 FL26

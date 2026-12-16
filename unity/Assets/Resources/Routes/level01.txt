@@ -1,0 +1,2 @@
+// First Shift: found by dotnet/Solver, 4.70 s, 2 flips, par 14 s
+R144 FR96 FR42

@@ -1,0 +1,2 @@
+// Ceiling Hatch: found by dotnet/Solver, 6.10 s, 3 flips, par 16 s
+R114 FR42 FR60 L6 FL36 R108

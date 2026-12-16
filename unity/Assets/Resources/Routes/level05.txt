@@ -1,0 +1,2 @@
+// Spike Garden: found by dotnet/Solver, 8.42 s, 7 flips, par 30 s
+R6 FR48 L18 FL30 R36 FR66 FL18 R102 FR78 FR66 FL6 R31
