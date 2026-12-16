@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravity Courier: recorded run</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Gravity Courier</h1>
+  <p>A Unity puzzle platformer: run, flip gravity while standing, and carry every parcel to the green drop zone.</p>
+</header>
+
+<p class="banner" id="banner">This is a <strong>recording of a real run</strong>, not the game running in your browser.
+Loading the recording&hellip;</p>
+
+<main>
+  <div class="controls">
+    <label>Level <select id="level"></select></label>
+    <button id="play" type="button">Pause</button>
+    <button id="restart" type="button">Restart</button>
+    <label>Speed <select id="speed"><option>0.25</option><option>0.5</option><option selected>1</option><option>2</option></select></label>
+    <input id="scrub" type="range" min="0" max="0" value="0" aria-label="Step in the recording">
+  </div>
+  <canvas id="view" width="1280" height="800" aria-label="Replay of the recorded run"></canvas>
+  <table id="results">
+    <thead><tr><th>Level</th><th>Time</th><th>Par</th><th>Flips</th><th>Deaths</th><th>Stars</th><th>Score</th></tr></thead>
+    <tbody></tbody>
+  </table>
+</main>
+
+<section>
+  <h2>What you are watching</h2>
+  <p>Each level's route was found by a search program (dotnet/Solver) and then played through the game's own rule code
+  (unity/Assets/Scripts/Core, the same files the Unity game compiles) under .NET. Every one of the 60 steps per second
+  was written to <a href="data/recording.json">data/recording.json</a>, and this page only draws those saved steps.</p>
+  <p>The Unity WebGL build is <strong>not run yet</strong>: building it needs a signed-in Unity editor. When it is built it goes in
+  <code>play/</code> next to this page.</p>
+  <p>Keys in the game: Left/Right or A/D to run, Space/Up/W to flip gravity (only while standing), R to restart, G to watch the solver's route.</p>
+</section>
+
+<footer><a href="https://github.com/LukasCS/gravity-courier">Source</a></footer>
+<script src="replay.js"></script>
+</body>
+</html>
