@@ -76,21 +76,21 @@ Unity -batchmode -quit -projectPath unity -executeMethod GravityCourier.EditorTo
 
 ## Measured
 
-All from one run of `python tools/prove.py` on 2026-12-16 (Linux container, 4 CPUs, .NET 8.0.134).
+All from one run of `python tools/prove.py` on 2026-12-16 on a Windows 11 laptop (Intel Core Ultra 9 275HX, .NET 8.0.428).
 Full output: `tools/prove_out.json`.
 
-- Rule tests: 28 passed, 0 failed (NUnit reports 36 ms).
+- Rule tests: 28 passed, 0 failed (NUnit reports 30 ms).
 - `python tools/see_it_run.py`: 9 of 9 checks passed (one of them reports the Unity build as not run yet).
-- Route finder: 6 of 6 levels finished with 0 deaths, 231,003 states searched in 816 ms in total.
+- Route finder: 6 of 6 levels finished with 0 deaths, 231,003 states searched in 436 ms in total.
 
 | Level | Route found | Par | Flips | States searched | Search time | Score |
 |---|---|---|---|---|---|---|
-| 1. First Shift | 4.70 s | 14 s | 2 | 2,787 | 32 ms | 1465 |
-| 2. Ceiling Hatch | 6.10 s | 16 s | 3 | 12,175 | 36 ms | 1495 |
-| 3. Two Boxes | 9.45 s | 26 s | 6 | 36,324 | 108 ms | 2827 |
-| 4. Service Shaft | 15.35 s | 24 s | 13 | 53,381 | 181 ms | 2432 |
-| 5. Spike Garden | 8.42 s | 30 s | 7 | 21,511 | 86 ms | 3079 |
-| 6. Night Delivery | 10.03 s | 40 s | 4 | 104,825 | 373 ms | 4498 |
+| 1. First Shift | 4.70 s | 14 s | 2 | 2,787 | 11 ms | 1465 |
+| 2. Ceiling Hatch | 6.10 s | 16 s | 3 | 12,175 | 13 ms | 1495 |
+| 3. Two Boxes | 9.45 s | 26 s | 6 | 36,324 | 50 ms | 2827 |
+| 4. Service Shaft | 15.35 s | 24 s | 13 | 53,381 | 94 ms | 2432 |
+| 5. Spike Garden | 8.42 s | 30 s | 7 | 21,511 | 17 ms | 3079 |
+| 6. Night Delivery | 10.03 s | 40 s | 4 | 104,825 | 251 ms | 4498 |
 
 - Recording: 3,243 saved steps (54 s of play), 82,317 bytes of JSON.
 - The par times are set for a person playing, so the routes found by search are far inside them.
