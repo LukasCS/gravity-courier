@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Builds the Unity game's rule code (unity/Assets/Scripts/Core) as a plain .NET library,
+       so the rules and the levels can be tested without the Unity editor. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>GravityCourier.Core</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../unity/Assets/Scripts/Core/**/*.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Build/
+bin/
+obj/
+*.csproj.user
+__pycache__/
+/unity/*.csproj
+/unity/*.sln
