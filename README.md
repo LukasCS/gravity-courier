@@ -132,3 +132,13 @@ tools/                    see_it_run.py, prove.py, check_replay.js, draw_frames.
 ```
 
 All levels, rules, art and sounds are original, made for this project. No outside data is used.
+
+## Screenshots
+
+![First shift start](shots/01_first_shift_start.png)
+
+![Two boxes carrying](shots/02_two_boxes_carrying.png)
+
+![Service shaft upside down](shots/03_service_shaft_upside_down.png)
+
+![Spike garden](shots/04_spike_garden.png)
